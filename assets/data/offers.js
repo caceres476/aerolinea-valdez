@@ -1,0 +1,1 @@
+window.AV=window.AV||{};AV.offers=[['cun',1290,1720,'Caribe mexicano'],['sjd',1590,2120,'Escápate al mar'],['oax',890,1187,'Cultura que inspira'],['pvr',1190,1587,'Atardeceres del Pacífico'],['mid',990,1320,'Un viaje a nuestras raíces'],['gdl',790,1054,'Descubre Jalisco']].map(([to,price,old,label])=>({from:'mex',to,price,old,label:label+' · −25 %'}));
